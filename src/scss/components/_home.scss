@@ -1,0 +1,130 @@
+@use "../util/" as u;
+
+.home {
+  align-items: center;
+  gap: u.rem(160);
+  width: 100%;
+  height: 100%;
+  &__enter {
+    padding: u.rem(50) u.rem(50);
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    .btn {
+      position: relative;
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--color-text);
+      background: none;
+      border: u.rem(2) solid var(--color-highlight);
+      border-radius: u.rem(8);
+      cursor: pointer;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .liquid {
+      background: linear-gradient(var(--color-highlight) 0 0) no-repeat
+        calc(200% - var(--p, 0%)) 100% / 200% var(--p, 0.2em);
+      transition: 0.3s var(--t, 0s),
+        background-position 0.3s calc(0.3s - var(--t, 0s));
+    }
+
+    .liquid:hover {
+      --p: 100%;
+      --t: 0.3s;
+      color: var(--color-border);
+    }
+  }
+  &__main {
+    margin-bottom: u.rem(50);
+  }
+  &__all {
+    padding: u.rem(50) u.rem(50);
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: u.rem(40);
+  bottom: u.rem(20);
+  ul {
+    display: flex;
+    gap: u.rem(8);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      display: inline-block;
+
+      .btn-page {
+        display: block;
+        padding: u.rem(6) u.rem(15);
+        text-decoration: none;
+        background-color: var(--color-bg);
+        color: var(--color-text);
+        border: u.rem(1) solid var(--color-border);
+        border-radius: u.rem(5); /* pill shape */
+        cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+          background-color: var(--color-highlight-light);
+          border-color: var(--color-highlight);
+          color: var(--color-highlight);
+        }
+
+        &.active {
+          background-color: var(--color-background);
+          color: #fff;
+          border-color: var(--color-highlight);
+        }
+      }
+
+      span {
+        padding: u.rem(6) u.rem(14);
+        display: block;
+        color: var(--color-text-muted);
+      }
+    }
+  }
+}
+
+
+  em {
+    font-style: normal;
+    background: var(--color-highlight);
+  }
+  @include u.breakpoint-down("large") {
+    .home__all {
+      width: fit-content;
+    }
+  }
+  @include u.breakpoint-down("medium") {
+    .home {
+      display: flex;
+      align-items: center;
+      gap: u.rem(160);
+      height: 100%;
+
+      &__main {
+        margin-bottom: u.rem(0);
+      }
+      &__all {
+        padding: u.rem(15) u.rem(10);
+        justify-content: center;
+        text-align: center;
+        display: flex;
+        flex-wrap: wrap;
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+:root,
+[data-theme="light"] {
+    --color-bg: hsl(60, 20%, 98%);
+    --color-header-bg: hsla(0, 0%, 93%, 0.623);
+    //--color-text: hsl(60, 53%, 3%);
+    --color-accent: hsl(60, 79%, 37%);
+    --color-secondary: hsl(60, 29%, 65%);
+    --color-highlight: hsl(64, 100%, 23%);
+    --color-border: hsl(60, 3%, 92%);
+    --color-text: hsl(60, 47%, 3%);
+    --color-dark-1: hsla(80, 16%, 15%, 0.637);
+    --color-dark-2: hsla(80, 16%, 15%, 0.473);
+    --color-dark-3: hsla(80, 16%, 15%, 0.308);
+    --color-dark-4: hsla(80, 16%, 15%, 0.219);
+}
+[data-theme="dark"],
+body.dark {
+  --color-bg: hsl(60, 20%, 2%);
+  --color-text: hsla(60, 100%, 99%, 0.973);
+    --color-header-bg: hsla(0, 4%, 5%, 0.623);
+  --color-accent: hsl(60, 58%, 26%);
+  --color-secondary: hsl(60, 36%, 31%);
+  --color-highlight: hsl(60, 61%, 40%);
+  --color-border: #2a2a2a;
+   --color-dark-1: hsla(80, 16%, 15%, 0.637);
+    --color-dark-2: hsla(80, 16%, 15%, 0.473);
+    --color-dark-3: hsla(80, 16%, 15%, 0.308);
+    --color-dark-4: hsla(80, 16%, 15%, 0.219);
+}
